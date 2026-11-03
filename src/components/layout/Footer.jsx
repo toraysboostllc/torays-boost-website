@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
-import { Instagram, Facebook } from "lucide-react";
 import { Logo } from "../ui/Logo.jsx";
+import { SOCIAL_PROFILES } from "../ui/SocialIcons.jsx";
 import { siteConfig } from "../../config/site.config.js";
 import { useLanguage } from "../../i18n/LanguageContext.jsx";
 
@@ -70,18 +70,27 @@ export function Footer() {
             ))}
           </div>
 
-          {(siteConfig.social.instagram || siteConfig.social.facebook) && (
-            <div className="flex gap-4">
-              {siteConfig.social.instagram && (
-                <a href={siteConfig.social.instagram} target="_blank" rel="noreferrer" aria-label="Instagram">
-                  <Instagram size={20} className="text-torays-text-secondary hover:text-torays-red" />
-                </a>
-              )}
-              {siteConfig.social.facebook && (
-                <a href={siteConfig.social.facebook} target="_blank" rel="noreferrer" aria-label="Facebook">
-                  <Facebook size={20} className="text-torays-text-secondary hover:text-torays-red" />
-                </a>
-              )}
+          {SOCIAL_PROFILES.length > 0 && (
+            <div className="flex flex-col gap-2.5">
+              <span className="text-xs font-heading font-semibold uppercase tracking-wide text-torays-text-muted">
+                {t("footer.followUs")}
+              </span>
+              <div className="flex flex-wrap gap-3">
+                {SOCIAL_PROFILES.map(({ id, label, href, Icon }) => (
+                  <a
+                    key={id}
+                    href={href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={label}
+                    title={label}
+                    data-social={id}
+                    className="flex h-11 w-11 items-center justify-center rounded-full border border-torays-line bg-torays-surface text-torays-text-secondary transition hover:border-torays-navy/30 hover:text-torays-navy hover:shadow-glow-navy"
+                  >
+                    <Icon size={20} aria-hidden="true" />
+                  </a>
+                ))}
+              </div>
             </div>
           )}
         </div>

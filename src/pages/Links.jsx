@@ -1,9 +1,10 @@
 import { useState } from "react";
-import { MessageCircle, Music2, Youtube, Instagram, Globe, Share2, Check } from "lucide-react";
+import { MessageCircle, Globe, Share2, Check } from "lucide-react";
 import { siteConfig } from "../config/site.config.js";
 import { buildWhatsAppLink } from "../lib/whatsapp.js";
 import { useSEO } from "../lib/seo.js";
 import { Logo } from "../components/ui/Logo.jsx";
+import { SOCIAL_PROFILES } from "../components/ui/SocialIcons.jsx";
 
 /**
  * "Link in bio" page for the NFC keychains and social profiles — one short,
@@ -12,9 +13,7 @@ import { Logo } from "../components/ui/Logo.jsx";
  */
 export const LINKS = [
   { id: "whatsapp", label: "WhatsApp — Get a repair quote", href: buildWhatsAppLink(), Icon: MessageCircle, primary: true },
-  { id: "tiktok", label: "TikTok", href: siteConfig.social.tiktok, Icon: Music2 },
-  { id: "youtube", label: "YouTube", href: siteConfig.social.youtube, Icon: Youtube },
-  { id: "instagram", label: "Instagram", href: siteConfig.social.instagram, Icon: Instagram },
+  ...SOCIAL_PROFILES,
   { id: "website", label: "Website — toraysboost.com", href: siteConfig.url, Icon: Globe },
 ].filter((l) => l.href);
 
@@ -56,7 +55,7 @@ export function Links() {
   };
   useSEO({
     title: "Links",
-    description: "Torays Boost — WhatsApp, TikTok, YouTube, Instagram and website. Microsoldering & electronics repair in Miami, FL.",
+    description: `Torays Boost — WhatsApp, ${SOCIAL_PROFILES.map((p) => p.label).join(", ")} and website. Microsoldering & electronics repair in Miami, FL.`,
     path: "/links",
   });
 

@@ -196,6 +196,7 @@ export const translations = {
       termsConditions: "Terms & Conditions",
       imageCredits: "Image Credits",
       allRightsReserved: "All rights reserved.",
+      followUs: "Follow us",
       localPages: {
         heading: "Miami Repair Guides",
         phoneRepair: "Phone repair in Miami",
@@ -480,6 +481,7 @@ export const translations = {
       termsConditions: "Términos y Condiciones",
       imageCredits: "Créditos de imágenes",
       allRightsReserved: "Todos los derechos reservados.",
+      followUs: "Síguenos",
       localPages: {
         heading: "Guías de Reparación en Miami",
         phoneRepair: "Reparación de teléfonos en Miami",
