@@ -3,9 +3,15 @@
  * approved for production — never mid-round. Keep in sync with the
  * "version" field in package.json.
  */
-export const APP_VERSION = "1.6.2";
+export const APP_VERSION = "1.6.3";
 
 export const VERSION_HISTORY = [
+  {
+    version: "1.6.3",
+    date: "2026-11-02",
+    summary:
+      "Footer gets a \"Follow us\" / \"Síguenos\" column with round icon links to the Torays Boost profiles (TikTok, YouTube, Instagram, Facebook), replacing the lone Instagram icon. /links and the Footer now read one shared list from site.config.js; /links adds a Facebook button and shows the real TikTok mark instead of a music note. No other page changes.",
+  },
   {
     version: "1.6.2",
     date: "2026-10-17",
