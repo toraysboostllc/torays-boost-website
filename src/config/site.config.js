@@ -36,7 +36,7 @@ export const siteConfig = {
 
   social: {
     instagram: "https://www.instagram.com/toraysboostllc",
-    facebook: "",
+    facebook: "https://www.facebook.com/ToraysBoostllc",
     tiktok: "https://www.tiktok.com/@toraysboost",
     youtube: "https://www.youtube.com/@toraysboost",
   },

@@ -6,8 +6,8 @@ import { Links, LINKS, SHARE_URL, shareLinksPage } from "../src/pages/Links.jsx"
 import { siteConfig } from "../src/config/site.config.js";
 
 describe("/links page (NFC keychains + social bio link)", () => {
-  it("lists WhatsApp first, then TikTok, YouTube, Instagram and the website", () => {
-    expect(LINKS.map((l) => l.id)).toEqual(["whatsapp", "tiktok", "youtube", "instagram", "website"]);
+  it("lists WhatsApp first, then TikTok, YouTube, Instagram, Facebook and the website", () => {
+    expect(LINKS.map((l) => l.id)).toEqual(["whatsapp", "tiktok", "youtube", "instagram", "facebook", "website"]);
   });
 
   it("uses the confirmed profiles and WhatsApp number", () => {
@@ -16,6 +16,7 @@ describe("/links page (NFC keychains + social bio link)", () => {
     expect(href.tiktok).toBe("https://www.tiktok.com/@toraysboost");
     expect(href.youtube).toBe("https://www.youtube.com/@toraysboost");
     expect(href.instagram).toBe("https://www.instagram.com/toraysboostllc");
+    expect(href.facebook).toBe("https://www.facebook.com/ToraysBoostllc");
     expect(href.website).toBe(siteConfig.url);
   });
 
@@ -26,7 +27,7 @@ describe("/links page (NFC keychains + social bio link)", () => {
       </MemoryRouter>,
     );
     const anchors = [...container.querySelectorAll("a[data-link]")];
-    expect(anchors).toHaveLength(5);
+    expect(anchors).toHaveLength(6);
     for (const a of anchors) {
       expect(a.getAttribute("target")).toBe("_blank");
       expect(a.getAttribute("rel")).toContain("noopener");
