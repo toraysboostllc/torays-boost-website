@@ -3,9 +3,15 @@
  * approved for production — never mid-round. Keep in sync with the
  * "version" field in package.json.
  */
-export const APP_VERSION = "1.6.3";
+export const APP_VERSION = "1.6.4";
 
 export const VERSION_HISTORY = [
+  {
+    version: "1.6.4",
+    date: "2026-11-22",
+    summary:
+      "Product manuals are now downloadable: the EN/ES user guides for the HDMI Dock TOPO and the HDMI-EKG are served as PDFs at /manuales/hdmi-topo.pdf and /manuales/hdmi-ekg.pdf, and the short links /topo and /ekg (with or without a trailing slash) redirect to them. Those short links are what the QR codes printed for the product boxes and listings point to, so they must never change — update the PDF behind them instead; a test pins every redirect and file. No other page changes.",
+  },
   {
     version: "1.6.3",
     date: "2026-11-02",
