@@ -2,7 +2,11 @@
   "redirects": [
     { "source": "/wholesale", "destination": "/", "permanent": false },
     { "source": "/wholesale/", "destination": "/", "permanent": false },
-    { "source": "/wholesale/:path*", "destination": "/", "permanent": false }
+    { "source": "/wholesale/:path*", "destination": "/", "permanent": false },
+    { "source": "/topo", "destination": "/manuales/hdmi-topo.pdf", "permanent": false },
+    { "source": "/topo/", "destination": "/manuales/hdmi-topo.pdf", "permanent": false },
+    { "source": "/ekg", "destination": "/manuales/hdmi-ekg.pdf", "permanent": false },
+    { "source": "/ekg/", "destination": "/manuales/hdmi-ekg.pdf", "permanent": false }
   ],
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
