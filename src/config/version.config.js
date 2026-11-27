@@ -3,9 +3,15 @@
  * approved for production — never mid-round. Keep in sync with the
  * "version" field in package.json.
  */
-export const APP_VERSION = "1.6.4";
+export const APP_VERSION = "1.6.5";
 
 export const VERSION_HISTORY = [
+  {
+    version: "1.6.5",
+    date: "2026-11-27",
+    summary:
+      "The PDF behind /topo (/manuales/hdmi-topo.pdf) is replaced with the new basic EN/ES quick guide that covers both TOPO units: one product photo, the three-step test, a calibration section marked as recommended (generic mode can flag a good pin on some consoles), a note about 3D-printed cases and button colors, and the support e-mail only in the footer. The /topo and /ekg links and the EKG manual are unchanged.",
+  },
   {
     version: "1.6.4",
     date: "2026-11-22",
