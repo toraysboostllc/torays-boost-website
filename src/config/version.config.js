@@ -3,9 +3,15 @@
  * approved for production — never mid-round. Keep in sync with the
  * "version" field in package.json.
  */
-export const APP_VERSION = "1.6.5";
+export const APP_VERSION = "1.6.6";
 
 export const VERSION_HISTORY = [
+  {
+    version: "1.6.6",
+    date: "2026-11-27",
+    summary:
+      "/topo now redirects to /manuales/HDMI-TOPO-manual-v2.pdf, a new file name for the same new quick guide. Phones that had already downloaded hdmi-topo.pdf kept opening their saved old copy; a new name forces the new guide. The printed QR link /topo is unchanged, and /manuales/hdmi-topo.pdf still serves the new guide for anyone with the direct link.",
+  },
   {
     version: "1.6.5",
     date: "2026-11-27",

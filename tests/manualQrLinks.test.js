@@ -10,7 +10,7 @@ const vercel = JSON.parse(readFileSync(join(root, "vercel.json"), "utf8"));
 // Printed QR codes on product boxes point at these short links, so they must
 // never break. Change the PDF behind them, not the link.
 const MANUAL_LINKS = [
-  { path: "/topo", pdf: "/manuales/hdmi-topo.pdf" },
+  { path: "/topo", pdf: "/manuales/HDMI-TOPO-manual-v2.pdf" },
   { path: "/ekg", pdf: "/manuales/hdmi-ekg.pdf" },
 ];
 
